@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dan$ Illustrator's Gallery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 導覽列 -->
+  <header class="navbar">
+    <a href="#home" class="logo">DAN$<span> GALLERY</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#collection">COLLECTION</a>
+      <a href="#gallery-intro">GALLERY</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <!-- HOME 首頁 -->
+  <main id="home">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-slides">
+        <div class="hero-slide active" style="background-image:url('images/hero-01.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('images/hero-02.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('images/hero-03.jpg')"></div>
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">A LITTLE WORLD OF ILLUSTRATIONS</p>
+        <h1>Dan$ Illustrator's<br>Gallery<span>.</span></h1>
+        <p class="hero-description">
+          Every illustration holds a feeling.<br>
+          Come in, take a look, and find yours.
+        </p>
+        <a href="#collection" class="primary-button">
+          EXPLORE GALLERY <span>↗</span>
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>ART / FEELINGS / LITTLE MOMENTS</span>
+        <span>01 — 03</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT THIS WORLD</p>
+        <h2>A place for<br><span>unspoken feelings.</span></h2>
+      </div>
+
+      <div class="about-content">
+        <div class="about-text">
+          <p>有些情緒很難用言語說明，卻能透過一張插畫被看見。</p>
+          <p>
+            這裡不只是一個收藏作品的地方，而是一座可以慢慢探索的插畫藝廊。
+            每個角落都有不同的情緒與故事，邀請你用自己的步調走進來，
+            在作品裡找到某個熟悉的瞬間。
+          </p>
+          <p class="about-highlight">
+            Maybe you'll find a little piece of yourself here.
+          </p>
+        </div>
+
+        <div class="about-collage">
+          <img src="images/about-01.jpg" alt="插畫作品一">
+          <img src="images/about-02.jpg" alt="插畫作品二">
+          <img src="images/about-03.jpg" alt="插畫作品三">
+          <img src="images/about-04.jpg" alt="插畫作品四">
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLECTION -->
+    <section class="section collection-section" id="collection">
+      <div class="section-heading">
+        <p class="eyebrow">02 / THE COLLECTION</p>
+        <h2>Four worlds,<br><span>four different feelings.</span></h2>
+        <p class="section-description">
+          Choose a world and explore the illustrations inside.
+        </p>
+      </div>
+
+      <div class="collection-grid">
+
+        <article class="collection-card">
+          <div class="collection-image">
+            <img src="images/category-happy-egg.jpg" alt="Happy Egg Series">
+            <span class="collection-number">01</span>
+          </div>
+          <div class="collection-info">
+            <div>
+              <h3>HAPPY EGG SERIES</h3>
+              <p>Little joys, big happiness.</p>
+            </div>
+            <button class="round-button enter-category" data-category="happy-egg" aria-label="進入 Happy Egg Series">↗</button>
+          </div>
+        </article>
+
+        <article class="collection-card">
+          <div class="collection-image">
+            <img src="images/category-whimsical.jpg" alt="Whimsical">
+            <span class="collection-number">02</span>
+          </div>
+          <div class="collection-info">
+            <div>
+              <h3>WHIMSICAL</h3>
+              <p>Everyday moments, little wonders.</p>
+            </div>
+            <button class="round-button enter-category" data-category="whimsical" aria-label="進入 Whimsical">↗</button>
+          </div>
+        </article>
+
+        <article class="collection-card">
+          <div class="collection-image">
+            <img src="images/category-dark-whispers.jpg" alt="Dark Whispers">
+            <span class="collection-number">03</span>
+          </div>
+          <div class="collection-info">
+            <div>
+              <h3>DARK WHISPERS</h3>
+              <p>The feelings we keep inside.</p>
+            </div>
+            <button class="round-button enter-category" data-category="dark-whispers" aria-label="進入 Dark Whispers">↗</button>
+          </div>
+        </article>
+
+        <article class="collection-card">
+          <div class="collection-image">
+            <img src="images/category-quirky-lines.jpg" alt="Quirky Lines">
+            <span class="collection-number">04</span>
+          </div>
+          <div class="collection-info">
+            <div>
+              <h3>QUIRKY LINES</h3>
+              <p>Messy thoughts, strange feelings.</p>
+            </div>
+            <button class="round-button enter-category" data-category="quirky-lines" aria-label="進入 Quirky Lines">↗</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- GALLERY INTRO -->
+    <section class="gallery-intro" id="gallery-intro">
+      <div class="gallery-intro-image"></div>
+
+      <div class="gallery-intro-content">
+        <p class="eyebrow">03 / YOUR GALLERY EXPERIENCE</p>
+        <h2>Don't just look.<br><span>Step inside.</span></h2>
+        <p>
+          Walk through the gallery, discover illustrations
+          and leave a feeling behind.
+        </p>
+        <button class="primary-button" id="startGallery">
+          ENTER THE GALLERY <span>↗</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <footer class="footer" id="contact">
+      <div class="footer-top">
+        <div>
+          <p class="eyebrow">A LITTLE WORLD BY DAN$</p>
+          <h2>See you inside<span>.</span></h2>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+          <a href="mailto:hello@example.com">CONTACT ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 DAN$ ILLUSTRATOR'S GALLERY</span>
+        <span>MADE WITH FEELINGS.</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- VIRTUAL GALLERY -->
+  <section class="virtual-gallery" id="virtualGallery" hidden>
+
+    <div class="exhibition-screen">
+
+      <!-- 畫廊上方導覽 -->
+      <div class="exhibition-topbar">
+        <button class="text-button" id="exitGallery">← BACK TO HOMEPAGE</button>
+        <span class="exhibition-label">DAN$ / VIRTUAL GALLERY</span>
+        <span class="exhibition-label">ART / FEELINGS / SPACE</span>
+      </div>
+
+      <!-- 展區切換 -->
+      <div class="room-navigation">
+        <p>CHOOSE AN EXHIBITION</p>
+        <div class="room-tabs">
+          <button class="room-tab active" data-category="happy-egg">01 HAPPY EGG</button>
+          <button class="room-tab" data-category="whimsical">02 WHIMSICAL</button>
+          <button class="room-tab" data-category="dark-whispers">03 DARK WHISPERS</button>
+          <button class="room-tab" data-category="quirky-lines">04 QUIRKY LINES</button>
+        </div>
+      </div>
+
+      <!-- 第一人稱畫廊 -->
+      <section class="gallery-experience" id="galleryRoom">
+
+        <div class="gallery-room" id="galleryScene">
+
+          <div class="room-back-wall"></div>
+          <div class="room-ceiling"></div>
+          <div class="room-floor"></div>
+
+          <div class="room-light light-left"></div>
+          <div class="room-light light-center"></div>
+          <div class="room-light light-right"></div>
+
+          <div class="room-perspective-line"></div>
+
+          <div class="room-sign">
+            <span id="roomNumber">01</span>
+            <h2 id="roomTitle">HAPPY EGG SERIES</h2>
+            <p id="roomSubtitle">A little world of unexpected happiness.</p>
+          </div>
+
+          <!-- 畫框左右切換按鈕 -->
+          <div class="gallery-artwork-area" id="galleryArtworkArea">
+
+            <button class="artwork-nav-button artwork-nav-prev" id="previousArtwork" aria-label="上一張作品">
+              <span class="nav-arrow">←</span>
+              <small>PREV</small>
+            </button>
+
+            <div class="artwork-frame" id="artworkFrame">
+              <img src="images/happy-egg-01.jpg" alt="展覽作品" id="artworkImage">
+            </div>
+
+            <button class="artwork-nav-button artwork-nav-next" id="nextArtwork" aria-label="下一張作品">
+              <span class="nav-arrow">→</span>
+              <small>NEXT</small>
+            </button>
+
+            <span class="frame-hint">CLICK THE ARTWORK TO VIEW</span>
+          </div>
+
+          <div class="room-side-decoration"></div>
+
+          <div class="room-caption">
+            <span>AN ILLUSTRATION SPACE</span>
+            <span id="sceneCounter">01 / 08</span>
+          </div>
+
+          <div class="coming-soon-hint" id="comingSoonHint" hidden>
+            <span class="coming-soon-dot"></span>
+            MORE ARTWORKS ARE COMING SOON. STAY TUNED!
+          </div>
+
+          <div class="movement-overlay" id="movementOverlay"></div>
+        </div>
+
+      </section>
+
+      <!-- 展覽底部 -->
+      <div class="exhibition-bottom">
+        <p id="artworkHint">Take your time. Look around.</p>
+        <button class="primary-button" id="goToFeelingBoard">
+          LEAVE A FEELING <span>↗</span>
+        </button>
+      </div>
+
+      <!-- Feeling Board 前的引導提示 -->
+      <div class="feeling-transition" id="feelingTransition">
+        <span class="transition-line"></span>
+        <div class="transition-copy">
+          <span>BEFORE YOU LEAVE</span>
+          <p>Every artwork leaves a feeling.<br><strong>What will you leave behind?</strong></p>
+        </div>
+        <span class="transition-arrow">↓</span>
+        <span class="transition-line"></span>
+      </div>
+
+      <!-- 情緒留言板 -->
+      <section class="feeling-board" id="feelingBoard">
+
+        <div class="feeling-board-heading">
+          <p class="eyebrow">A WALL OF FEELINGS</p>
+          <h2>Leave a little<br><span>piece of yourself.</span></h2>
+          <p id="feelingDescription">
+            Every feeling deserves a place to stay.
+          </p>
+        </div>
+
+        <div class="feeling-content">
+
+          <div class="feeling-options">
+            <h3>CHOOSE A FEELING</h3>
+            <div class="mood-list" id="moodList"></div>
+
+            <label for="customFeeling">OR WRITE YOUR OWN</label>
+            <textarea
+              id="customFeeling"
+              rows="3"
+              maxlength="80"
+              placeholder="Write down what you're feeling..."
+            ></textarea>
+
+            <button class="primary-button" id="postFeeling">
+              PIN MY NOTE <span>↗</span>
+            </button>
+
+            <p class="small-note">Your note is saved in this browser.</p>
+          </div>
+
+          <div class="feeling-wall">
+            <div class="feeling-wall-top">
+              <span>THE FEELING WALL</span>
+              <span id="noteCount">0 NOTES</span>
+            </div>
+            <div class="sticky-notes" id="stickyNotes">
+              <p class="empty-wall">The wall is waiting for your feelings.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="text-button" id="returnToExhibition">
+          ← BACK TO EXHIBITION
+        </button>
+
+      </section>
+
+      <!-- 畫廊頁尾 -->
+      <footer class="gallery-footer">
+        <span>DAN$ ILLUSTRATOR'S GALLERY</span>
+        <span>THANK YOU FOR WALKING THROUGH.</span>
+        <button class="text-button" id="exitGalleryBottom">BACK TO HOMEPAGE ↑</button>
+      </footer>
+
+    </div>
+  </section>
+
+  <!-- 作品放大視窗 -->
+  <div class="artwork-modal" id="artworkModal" hidden>
+    <button class="modal-close" id="closeArtwork" aria-label="關閉">×</button>
+    <img src="" alt="放大作品" id="modalArtworkImage">
+    <p class="modal-caption">DAN$ / ILLUSTRATOR'S GALLERY</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
