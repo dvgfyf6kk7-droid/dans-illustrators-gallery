@@ -1,7 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-DK559PV063"></script>
   <script>
@@ -13,8 +13,22 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dan$ Illustrator's Gallery</title>
+  <meta name="description" content="走進 Dan$ Illustrator's Gallery，探索角色創造、音樂想像、情緒具象化與線條實驗四個插畫系列，在作品中找到自己的感受。">
+  <meta name="theme-color" content="#171615">
 
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dan$ Illustrator's Gallery">
+  <meta property="og:description" content="Every illustration holds a feeling. Come in, take a look, and find yours.">
+  <meta property="og:url" content="https://dvgfyf6kk7-droid.github.io/dans-illustrators-gallery/">
+  <meta property="og:image" content="https://dvgfyf6kk7-droid.github.io/dans-illustrators-gallery/images/hero-01.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title>Dan$ Illustrator's Gallery｜插畫作品與情緒藝廊</title>
+
+  <!-- Bootstrap Grid -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -79,14 +93,22 @@
 
       <div class="about-content">
         <div class="about-text">
-          <p>有些情緒很難用言語說明，卻能透過一張插畫被看見。</p>
+          <p>Dan$ 是一個以繪畫記錄想法與情緒的創作空間。</p>
+
           <p>
-            這裡不只是一個收藏作品的地方，而是一座可以慢慢探索的插畫藝廊。
-            每個角落都有不同的情緒與故事，邀請你用自己的步調走進來，
-            在作品裡找到某個熟悉的瞬間。
+            創作不一定有固定的起點，有時是為了抒發當下的心情，有時則是腦海中突然閃過的一個畫面，便成為一幅作品的開始。
           </p>
+
+          <p>
+            創作風格不受單一形式限制，從可愛、搞怪、奇幻到情緒化的表現，都能在不同系列中找到各自的位置。也因此，畫廊分成四個不同系列，呈現多樣且自由的創作面貌。
+          </p>
+
+          <p>
+            比起單純展示作品，更希望每件作品都能帶給觀眾不同的感受。無論是在悲傷中找到共鳴與陪伴，或是從怪奇的線條與想像中獲得快樂，都歡迎在 Feeling Board 留下自己的想法，讓每一次觀看都成為一場雙向的交流。
+          </p>
+
           <p class="about-highlight">
-            Maybe you'll find a little piece of yourself here.
+            ART / IMAGINATION / EMOTION / EXPERIMENT
           </p>
         </div>
 
@@ -109,9 +131,9 @@
         </p>
       </div>
 
-      <div class="collection-grid">
+      <div class="collection-grid row g-4">
 
-        <article class="collection-card">
+        <article class="collection-card col-12 col-md-6">
           <div class="collection-image">
             <img src="images/category-happy-egg.jpg" alt="Happy Egg Series">
             <span class="collection-number">01</span>
@@ -119,13 +141,16 @@
           <div class="collection-info">
             <div>
               <h3>HAPPY EGG SERIES</h3>
-              <p>Little joys, big happiness.</p>
+              <p>角色創造</p>
+              <p class="collection-description">
+                以一顆帶有個人特色的蛋為起點，發展出可愛又有個性的原創角色。
+              </p>
             </div>
             <button class="round-button enter-category" data-category="happy-egg" aria-label="進入 Happy Egg Series">↗</button>
           </div>
         </article>
 
-        <article class="collection-card">
+        <article class="collection-card col-12 col-md-6">
           <div class="collection-image">
             <img src="images/category-whimsical.jpg" alt="Whimsical">
             <span class="collection-number">02</span>
@@ -133,13 +158,16 @@
           <div class="collection-info">
             <div>
               <h3>WHIMSICAL</h3>
-              <p>Everyday moments, little wonders.</p>
+              <p>音樂與想像</p>
+              <p class="collection-description">
+                將聆聽音樂時浮現的畫面，轉化成奇幻、跳躍的視覺想像。
+              </p>
             </div>
             <button class="round-button enter-category" data-category="whimsical" aria-label="進入 Whimsical">↗</button>
           </div>
         </article>
 
-        <article class="collection-card">
+        <article class="collection-card col-12 col-md-6">
           <div class="collection-image">
             <img src="images/category-dark-whispers.jpg" alt="Dark Whispers">
             <span class="collection-number">03</span>
@@ -147,13 +175,16 @@
           <div class="collection-info">
             <div>
               <h3>DARK WHISPERS</h3>
-              <p>The feelings we keep inside.</p>
+              <p>情緒具象化</p>
+              <p class="collection-description">
+                從低落的心情出發，將難以言說的內在感受轉化為圖像。
+              </p>
             </div>
             <button class="round-button enter-category" data-category="dark-whispers" aria-label="進入 Dark Whispers">↗</button>
           </div>
         </article>
 
-        <article class="collection-card">
+        <article class="collection-card col-12 col-md-6">
           <div class="collection-image">
             <img src="images/category-quirky-lines.jpg" alt="Quirky Lines">
             <span class="collection-number">04</span>
@@ -161,7 +192,10 @@
           <div class="collection-info">
             <div>
               <h3>QUIRKY LINES</h3>
-              <p>Messy thoughts, strange feelings.</p>
+              <p>線條實驗</p>
+              <p class="collection-description">
+                不預設最終畫面，透過自由線條探索未知的構圖與可能性。
+              </p>
             </div>
             <button class="round-button enter-category" data-category="quirky-lines" aria-label="進入 Quirky Lines">↗</button>
           </div>
@@ -333,7 +367,7 @@
               PIN MY NOTE <span>↗</span>
             </button>
 
-            <p class="small-note">Your note is saved in this browser.</p>
+            <p class="small-note">Your note will be shared on the gallery wall.</p>
           </div>
 
           <div class="feeling-wall">
