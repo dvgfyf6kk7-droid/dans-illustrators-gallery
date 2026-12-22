@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", () => {
 
   /* =====================================
@@ -14,7 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const categories = {
     "happy-egg": {
       title: "HAPPY EGG SERIES",
-      subtitle: "A little world of unexpected happiness.",
+      subtitle: "一顆帶有個人特色的蛋，從可愛角色開始發展成原創 IP。",
       images: createImageList("happy-egg", 8),
       feelings: [
         "莫名其妙的快樂",
@@ -28,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     "whimsical": {
       title: "WHIMSICAL",
-      subtitle: "Little moments, little memories.",
+      subtitle: "把聆聽音樂時浮現的畫面，轉化成奇幻又自由的視覺想像。",
       images: createImageList("whimsical", 8),
       feelings: [
         "今天也算努力了",
@@ -42,7 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     "dark-whispers": {
       title: "DARK WHISPERS",
-      subtitle: "The feelings we keep to ourselves.",
+      subtitle: "將低落與難以言說的內在感受，轉化成具體的視覺元素。",
       images: createImageList("dark-whispers", 15),
       feelings: [
         "說不出口的失落",
@@ -56,7 +57,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     "quirky-lines": {
       title: "QUIRKY LINES",
-      subtitle: "A collection of complicated little feelings.",
+      subtitle: "不預設最終畫面，透過自由線條探索構圖與創作的可能性。",
       images: createImageList("quirky-lines", 6),
       feelings: [
         "腦袋打結",
@@ -76,6 +77,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const imagePath = "images/";
 
+  // Google Apps Script 網址
   const API_URL =
     "https://script.google.com/macros/s/AKfycbx-yImBM2yh1_Lx1aP76I7Bydfv-dqT6bXZjAq0_QQI9wZuwc1kAjD3TyGDKq3i88LIKg/exec";
 
@@ -121,18 +123,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     3. GA4 事件追蹤
-  ===================================== */
-
-  function trackGA4Event(eventName, params = {}) {
-    if (typeof window.gtag === "function") {
-      window.gtag("event", eventName, params);
-    }
-  }
-
-
-  /* =====================================
-     4. 產生唯一 ID
+     3. 產生唯一 ID
   ===================================== */
 
   function createId() {
@@ -146,7 +137,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     5. 取得訪客識別碼
+     4. 取得訪客識別碼
   ===================================== */
 
   function getVisitorId() {
@@ -174,7 +165,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     6. Google Apps Script JSONP 讀取
+     4-1. GA4 互動事件追蹤
+     不傳送留言內容或訪客識別碼
+  ===================================== */
+
+  function trackGAEvent(eventName, params = {}) {
+    if (typeof window.gtag !== "function") return;
+
+    window.gtag("event", eventName, {
+      ...params
+    });
+  }
+
+
+  /* =====================================
+     5. Google Apps Script JSONP 讀取
   ===================================== */
 
   function loadCloudNotes() {
@@ -241,7 +246,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     7. Google Apps Script 寫入
+     6. Google Apps Script 寫入
   ===================================== */
 
   async function sendCloudAction(data) {
@@ -270,7 +275,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     8. 首頁 HERO 輪播
+     7. 首頁 HERO 輪播
   ===================================== */
 
   const heroSlides = document.querySelectorAll(".hero-slide");
@@ -289,7 +294,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     9. 手機版導覽選單
+     8. 手機版導覽選單
   ===================================== */
 
   const menuToggle = document.getElementById("menuToggle");
@@ -309,7 +314,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     10. 首頁導覽列平滑跳轉
+     9. 首頁導覽列平滑跳轉
   ===================================== */
 
   document.querySelectorAll('a[href^="#"]').forEach(link => {
@@ -330,7 +335,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     11. 進入畫廊
+     10. 進入畫廊
   ===================================== */
 
   function enterGallery(categoryName = "happy-egg") {
@@ -362,7 +367,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     12. 從首頁進入指定分類
+     11. 從首頁進入指定分類
   ===================================== */
 
   document.querySelectorAll(".enter-category").forEach(button => {
@@ -373,7 +378,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     13. 從 GALLERY INTRO 進入畫廊
+     12. 從 GALLERY INTRO 進入畫廊
   ===================================== */
 
   const startGalleryButton = document.getElementById("startGallery");
@@ -386,7 +391,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     14. 離開畫廊，回到首頁
+     13. 離開畫廊，回到首頁
   ===================================== */
 
   function exitGallery() {
@@ -416,7 +421,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     15. 更新展區資訊
+     14. 更新展區資訊
   ===================================== */
 
   function updateCategory() {
@@ -454,7 +459,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     16. 四個展區切換
+     15. 四個展區切換
   ===================================== */
 
   document.querySelectorAll(".room-tab").forEach(button => {
@@ -485,7 +490,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     17. 更新作品圖片與張數
+     16. 更新作品圖片與張數
   ===================================== */
 
   function updateArtwork(updateImage = true) {
@@ -533,7 +538,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     18. 作品溶解轉場
+     17. 作品溶解轉場
   ===================================== */
 
   function moveGallery(direction) {
@@ -636,7 +641,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     19. 上一幅作品
+     18. 上一幅作品
   ===================================== */
 
   if (previousButton) {
@@ -647,7 +652,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     20. 下一幅作品
+     19. 下一幅作品
   ===================================== */
 
   if (nextButton) {
@@ -658,7 +663,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     21. 點擊作品放大
+     20. 點擊作品放大
   ===================================== */
 
   function openArtwork() {
@@ -709,19 +714,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     22. 前往 Feeling Board
+     21. 前往 Feeling Board
   ===================================== */
 
   const goToFeelingBoard = document.getElementById("goToFeelingBoard");
 
   if (goToFeelingBoard) {
     goToFeelingBoard.addEventListener("click", () => {
-
-      // GA4：記錄訪客進入心情留言區
-      trackGA4Event("view_feeling_board", {
-        category: currentCategory
-      });
-
       const feelingTransition =
         document.getElementById("feelingTransition");
 
@@ -731,12 +730,16 @@ document.addEventListener("DOMContentLoaded", () => {
           block: "center"
         });
       }
+
+      trackGAEvent("view_feeling_board", {
+        category: currentCategory
+      });
     });
   }
 
 
   /* =====================================
-     23. 顯示心情選項
+     22. 顯示心情選項
   ===================================== */
 
   function renderMoodOptions() {
@@ -771,7 +774,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     24. 顯示雲端留言
+     23. 顯示雲端留言
   ===================================== */
 
   function renderNotes() {
@@ -836,7 +839,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     25. 刪除自己的留言
+     24. 刪除自己的留言
   ===================================== */
 
   async function deleteNote(noteId) {
@@ -879,12 +882,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (stillExists) {
       alert("刪除尚未完成，請稍後再試。");
     } else {
-
-      // GA4：只有確認留言已經消失後才記錄刪除事件
-      trackGA4Event("delete_feeling", {
+      trackGAEvent("delete_feeling", {
         category: currentCategory
       });
-
       alert("留言已刪除！");
     }
 
@@ -893,7 +893,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     26. 發布自己的心情
+     25. 發布自己的心情
   ===================================== */
 
   const postFeelingButton = document.getElementById("postFeeling");
@@ -913,8 +913,8 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
 
-      if (feelingText.length > 500) {
-        alert("留言最多只能輸入 500 個字。");
+      if (feelingText.length > 80) {
+        alert("留言最多只能輸入 80 個字。");
         return;
       }
 
@@ -960,8 +960,7 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
 
-      // GA4：只有確認留言已成功寫入後才記錄發布事件
-      trackGA4Event("post_feeling", {
+      trackGAEvent("post_feeling", {
         category: currentCategory
       });
 
@@ -986,7 +985,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     27. 從便利貼牆回到展覽
+     26. 從便利貼牆回到展覽
   ===================================== */
 
   const returnToExhibition =
@@ -1007,7 +1006,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   /* =====================================
-     28. 初始化
+     27. 初始化
   ===================================== */
 
   updateCategory();
